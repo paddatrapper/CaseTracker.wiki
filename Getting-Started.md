@@ -19,7 +19,7 @@ Development
  1. Commit your changes to your branch.
  1. Create a Pull Request to the master repository.
 
-CaseTracker is two discrete applications - the client and the server. These can be run using the scripts [test_client.sh](scripts/test_client.sh) and [test_server.sh](scripts/test_server.sh) if development is done on Linux. Otherwise `mvn test` from within the [client](client/) or [server](server/) directories will run the tests. 
+CaseTracker is two discrete applications - the client and the server. These can be run using the scripts [test_client.sh](https://github.com/paddatrapper/CaseTracker/blob/master/scripts/test_client.sh) and [test_server.sh](https://github.com/paddatrapper/CaseTracker/blob/master/scripts/test_server.sh) if development is done on Linux. Otherwise `mvn test` from within the [client](https://github.com/paddatrapper/CaseTracker/tree/master/client) or [server](https://github.com/paddatrapper/CaseTracker/tree/master/server) directories will run the tests. 
 
 **Please Note:** The server needs to be running when the client is tested:
 
