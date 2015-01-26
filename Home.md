@@ -2,6 +2,8 @@ Welcome to **CaseTracker** - an open source case management system intended for 
 
 This documentation is intended as a guide for **developers** interested in contributing to the project. As CaseTracker is currently in Alpha users are suggested to not try it yet until it has become more functional.
 
+The [server](kritsit.ddns.net/casetracker/server/index.html) and [client](kritsit.ddns.net/casetracker/client) websites contain the majority of the technical documentation and overview.
+
 Navigation
 ==========
 |            About           |   Getting Started   |   Guidelines   |   Road Map   |
