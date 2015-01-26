@@ -1,1 +1,1 @@
-[[Home]] | [[About]] | [[Getting Started]] | Released under the [GNU GPL v3.0](LICENCE.md)
+[[Home]] | [[About]] | [[Getting Started]] | [[Contact Us]] | Released under the [GNU GPL v3.0](LICENCE.md)
