@@ -8,7 +8,7 @@ Navigation
 ==========
 |            About           |   Getting Started   |   Guidelines   |   Road Map   |
 |----------------------------|---------------------|----------------|--------------|
-|[[About CaseTracker|About]] | [[Getting Started]] | [[Guidelines]] | [[Road Map]] |
+|          [[About]]         | [[Getting Started]] | [[Guidelines]] | [[Road Map]] |
 | What CaseTracker is and why we developed it | How to get started developing CaseTracker | Guidelines for contributing - code and practices | What can be expected in the near future|
 
 Support
