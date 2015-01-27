@@ -1,0 +1,5 @@
+CaseTracker makes use of a MySQL database currently hosted on kritsit.ddns.net on port 3306. The database is named CaseTracker and is accessed through the user CaseTracker.
+
+The database will provide a centralised storage location for all the data relating to the on-going cases of the NSPCA. This is critical as the software solution will consist of many clients connecting to a single server. The data in the database will be read by the program when it starts up. During the course of the running of the software the user will be able to make changes to the data that is displayed in the GUI. The database will then be updated to reflect these changes. The users with editor permissions will be able to create and update case records. This will in some cases include creating new defendant records and editing existing ones. Users with administrator permissions will be able to create, update and delete records in the staff database. This will be how they manage the users of the software.
+
+![](http://i.imgur.com/YLxAM1J.png)
