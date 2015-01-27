@@ -2,7 +2,7 @@ There are still many things that need to be implemented. This is a list of featu
 
 Alpha
 ======
- * [[User Interfaces]]
+ * [User Interfaces](http://imgur.com/a/o6zaU)
 
 The UI will stay the same as the [previous design](https://github.com/paddatrapper/CaseTrackerOld/). The functionality, however, needs to be removed from the GUI classes and moved to separate classes and interfaces (Separation of Concerns).
 
