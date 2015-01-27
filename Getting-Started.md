@@ -2,7 +2,7 @@ Developers with any level of skill in Java are always welcome. CaseTracker makes
 
 CaseTracker follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) and [Clean Code](https://www.ufm.edu/images/0/04/Clean_Code.pdf) principles. This means that all pull requests should include Unit Tests for the code that it deals with.
 
-The [[Business Logic]] page outlines the specifics of what is required from CaseTracker and the planned implementation. Please note that this is only **planned** and so we are open to alternative suggestions. The project uses [[Database]] currently hosted on kritsit.ddns.net on port 3306.
+The [[Business Logic]] page outlines the specifics of what is required from CaseTracker and the planned implementation. Please note that this is only **planned** and so we are open to alternative suggestions. The project uses a [[Database]] currently hosted on kritsit.ddns.net on port 3306.
 
 Set Up
 =======
