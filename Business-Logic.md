@@ -28,7 +28,7 @@ There are three types of users that will make use of CaseTracker: Administrators
 
 ### Administrators
 Administrator type users will be the managers of the application. They will have wide reaching access to many features in the program. Administrators will manage user accounts with the ability to create users, manage permission groups as well as performing password resets. They will be the users who will decide the requirements of other employees and provide them with accounts accordingly.
-0
+
 ### Editors
 Investigators will be the primary editors of CaseTracker. They will be able to create, delete, view and edit case records and add and view offender records. They will not be able to manage user accounts or delete offender records. Editors will the main group of users and will maintain much of the daily operations of CaseTracker.
 
