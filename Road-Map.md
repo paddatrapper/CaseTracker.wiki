@@ -1,4 +1,4 @@
-There are still many things that need to be implemented. This is a list of features that need to be implemented. If there is an issue relating to the feature someone may already be working on it, if not then feel free to open an issue and/or start developing it.
+There are still many things that need to be implemented from the [[Business Logic]] requirement. This is a list of features that need to be implemented. If there is an issue relating to the feature someone may already be working on it, if not then feel free to open an issue and/or start developing it.
 
 Alpha
 ======
