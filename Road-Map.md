@@ -4,7 +4,7 @@ Alpha
 ======
  * [User Interfaces](http://imgur.com/a/o6zaU)
 
-The UI will stay the same as the [previous design](https://github.com/paddatrapper/CaseTrackerOld/). The functionality, however, needs to be removed from the GUI classes and moved to separate classes and interfaces (Separation of Concerns).
+The UI will maintain the same look as the [previous design](https://github.com/paddatrapper/CaseTrackerOld/). They do however, need to me moved to JavaFX fmxl layouts
 
  * Case management
 
