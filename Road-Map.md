@@ -2,10 +2,6 @@ There are still many things that need to be implemented from the [[Business Logi
 
 Alpha
 ======
- * [User Interfaces](http://imgur.com/a/o6zaU)
-
-The UI will maintain the same look as the [previous design](https://github.com/paddatrapper/CaseTrackerOld/). They do however, need to me moved to JavaFX fmxl layouts
-
  * Case management
 
 The core of CaseTracker is managing cases. This needs to be implemented. Users need to be able create and edit cases. 
@@ -17,10 +13,6 @@ Admins need to be able to create, edit and remove users. They must be able to re
 * Vehicle management
 
 Defendants often make use of vehicles and these need to be traced and managed. Editors need to be able to add vehicles to a defendant as well as edit and delete them.
-
-* Calendar
-
-Users must be able to view upcoming return visits and court dates. Ideally this will integrate with Microsoft Outlook and other calendar applications.
 
 * Reporting
 
