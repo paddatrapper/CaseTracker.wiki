@@ -12,4 +12,4 @@ For technical documentation about the project's requirements please see the Case
 
 Contact Us
 =============
-We are active in the [/r/progether](www.reddit.com/r/progether/) IRC channel [#reddit-progether](http://webchat.freenode.net/?channels=reddit-progether&uio=d4). More details can be found on our [[Contact Us]] page. 
+See our [[Contact Us]] page. 
