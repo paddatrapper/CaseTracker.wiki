@@ -7,7 +7,7 @@ The [[Business Logic]] page outlines the specifics of what is required from Case
 Set Up
 =======
 
- 1. Install Maven and at least JDK 7.
+ 1. Install Maven and the latest JDK 8 update.
  1. Fork and clone the CaseTracker repository.
 
 Development
