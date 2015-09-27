@@ -1,6 +1,6 @@
 Developers with any level of skill in Java are always welcome. CaseTracker makes use of [Maven](maven.apache.org) to manage the life cycle of the project. 
 
-CaseTracker follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) and [Clean Code](https://www.ufm.edu/images/0/04/Clean_Code.pdf) principles. This means that all pull requests should include Unit Tests for the code that it deals with.
+CaseTracker follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) and [Clean Code](http://www.planetgeek.ch/wp-content/uploads/2013/06/Clean-Code-V2.2.pdf) principles. This means that all pull requests should include Unit Tests for the code that it deals with.
 
 The [[Business Logic]] page outlines the specifics of what is required from CaseTracker and the planned implementation. Please note that this is only **planned** and so we are open to alternative suggestions. The project uses a [[Database]] currently hosted on kritsit.ddns.net on port 3306.
 
@@ -21,8 +21,4 @@ Development
  1. Commit your changes to your branch.
  1. Create a Pull Request to the master repository.
 
-CaseTracker is two discrete applications - the client and the server. These can be run using the scripts [test_client.sh](https://github.com/paddatrapper/CaseTracker/blob/master/scripts/test_client.sh) and [test_server.sh](https://github.com/paddatrapper/CaseTracker/blob/master/scripts/test_server.sh) if development is done on Linux. Otherwise `mvn test` from within the [client](https://github.com/paddatrapper/CaseTracker/tree/master/client) or [server](https://github.com/paddatrapper/CaseTracker/tree/master/server) directories will run the tests. 
-
-**Please Note:** The server needs to be running when the client is tested:
-
-`java -jar server/target/server-0.1a-SNAPSHOT-jar-with-dependencies.jar`
+CaseTracker is two discrete applications - the client and the server. These can be run using the script [project.sh](https://github.com/paddatrapper/CaseTracker/blob/master/scripts/project.sh) if development is done on Linux. Otherwise `mvn test` from within the root, [client](https://github.com/paddatrapper/CaseTracker/tree/master/client) or [server](https://github.com/paddatrapper/CaseTracker/tree/master/server) directories will run the tests.
