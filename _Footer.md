@@ -1,1 +1,1 @@
-[[Home]] | [[About]] | [[Getting Started]] | [[Contact Us]] | Released under the [GNU GPL v3.0](LICENCE.md)
+[[Home]] | [[About]] | [[Getting Started]] | [[Contact Us]] | Released under the [GNU GPL v3.0](https://github.com/paddatrapper/CaseTracker/blob/master/LICENSE.md)
